@@ -1,6 +1,6 @@
 # 🌸 BloomInvites
 
-BloomInvites is a full-stack web application for creating **eco-friendly, plantable wedding invitations**.  
+BloomInvites is a full-stack web application for creating **eco-friendly, plantable invitations**.  
 Users can browse designs, customize invites, and manage their accounts securely.
 
 ---
